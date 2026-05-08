@@ -1,0 +1,63 @@
+# Dataset folders (too large for git)
+# ML-model-traning/food-calorie-estimator/evaluation/
+# ML-model-traning/food-calorie-estimator/validation/
+# ML-model-traning/food-calorie-estimator/training/
+# ML-model-traning/USDA-National-Nutrient-Database/
+# Dependencies
+node_modules/
+package-lock.json
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Build outputs
+dist/
+build/
+*.local
+
+# Python virtual environments
+venv/
+.venv/
+env/
+backend/ML-api/venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.ipynb_checkpoints/
+
+# ML Models
+*.h5
+*.pkl
+*.joblib
+*.model
+
+# Additional local ML artifacts
+# ML-model-traning/NutriTrackMLMODEL.ipynb
+# ML-model-traning/food-subset/
